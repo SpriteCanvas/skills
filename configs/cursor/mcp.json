@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "spritecanvas": {
+      "url": "https://spritecanvas.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:SPRITECANVAS_API_KEY}"
+      }
+    }
+  }
+}
